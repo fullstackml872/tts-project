@@ -22,7 +22,7 @@ Application web qui transforme un texte en audio. On crée un compte, on écrit 
 1. Cloner le dépôt et se placer sur `dev`
 
    ```bash
-   git clone https://github.com/<votre-user>/tts-project.git
+   git clone https://github.com/fullstackml872/tts-project.git
    cd tts-project
    git checkout dev
    ```
