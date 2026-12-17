@@ -1,0 +1,33 @@
+# Dépendances
+node_modules/
+
+# Variables d'environnement (SECRETS!)
+.env
+.env.local
+.env.production
+.env.*.local
+
+# Build
+frontend/dist/
+frontend/build/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# IDE
+.vscode/
+.idea/
+*.swp
+
+# Logs
+*.log
+npm-debug.log*
+
+# Projet : MP3 générés par les utilisateurs (données, pas du code)
+backend/audio/
+
+# Python (test du provider)
+.venv/
+__pycache__/
+provider-test/test_output.mp3
